@@ -1,5 +1,6 @@
 Welcome to the Rpi-python wiki!
-[Le Adv command](LE-Advertising-Command)
+
+* [Le Adv command](LE-Advertising-Command)
 ### Parts list
 #### Raspberry Pi kit
 *  Raspberry Pi 3 X1
