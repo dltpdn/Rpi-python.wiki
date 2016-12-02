@@ -1,5 +1,5 @@
 * 의존 패키지 설치
-'sudo apt-get update'
+`sudo apt-get update`
 'sudo apt-get install libjpeg8-dev imagemagick libv4l-dev'
 
 * 소스코드 다운로드
