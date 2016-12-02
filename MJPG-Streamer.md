@@ -1,6 +1,6 @@
 * 의존 패키지 설치
-`sudo apt-get update`
-`sudo apt-get install libjpeg8-dev imagemagick libv4l-dev`
+** `sudo apt-get update`
+** `sudo apt-get install libjpeg8-dev imagemagick libv4l-dev`
 
 * 소스코드 다운로드
 'wget http://sourceforge.net/code-snapshots/svn/m/mj/mjpg-streamer/code/mjpg-streamer-code-182.zip'
