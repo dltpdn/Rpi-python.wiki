@@ -1,6 +1,7 @@
 Welcome to the Rpi-python wiki!
 
 * [Le Adv command](LE-Advertising-Command)
+* [MJPG Streamer](MJPG-Streamer)
 
 ### Parts list
 #### Raspberry Pi kit
