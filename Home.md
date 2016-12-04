@@ -48,11 +48,10 @@ Welcome to the Rpi-python wiki!
 * Resistor 220ohm (http://www.eleparts.co.kr/EPX34LPV)
 * Resistor 1Kohm (http://www.eleparts.co.kr/EPX34LRU)
 * Resistor 2Kohm (http://www.eleparts.co.kr/EPX34LT6)
-* Resistor 4.7Kohm
 * Resistor 10Kohm (http://www.eleparts.co.kr/EPX3333P)
 * Resistor 1Mohm (http://www.eleparts.co.kr/EPX34LVU)
 
 #### Others
 * USB Mini Fan (http://www.eleparts.co.kr/EPXDJJKP)
-* Wireless Keyboard
+* Wireless Keyboard (http://www.eleparts.co.kr/EPXDPT3A)
 * Mini Portable Speaker (http://www.eleparts.co.kr/EPXFCFP7)
