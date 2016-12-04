@@ -18,6 +18,8 @@ Welcome to the Rpi-python wiki!
 * USB cable
 
 #### Modules
+* Arduino Uno R3 (http://mechasolution.com/shop/goods/goods_view.php?&goodsno=71796)
+* Arduino USB B Cable (http://mechasolution.com/shop/goods/goods_view.php?goodsno=7655&category=117003001)
 * DHT11 temprature/Huminity sensor (http://eleparts.co.kr/EPX38PY7)
 * Touch Sensor (http://eleparts.co.kr/EPX38GLH)
 * Ultra Sonic Sensor (http://www.eleparts.co.kr/EPXF6C83)
