@@ -12,7 +12,7 @@ Welcome to the Rpi-python wiki!
 * HDMI Cable 1M X1
 * Eather net Lan cable X1
 
-####LCD Box (http://eleparts.co.kr/EPXGR7KV)
+#### LCD Display Box (http://eleparts.co.kr/EPXGR7KV)
 * 7inch LCD Monitor
 * HMDI cable
 * USB cable
@@ -34,24 +34,25 @@ Welcome to the Rpi-python wiki!
 * Buzzer (http://www.eleparts.co.kr/EPX33HF7)
 * Transistor 2n2222 1X (http://eleparts.co.kr/EPX3BYTU)
 * Rotary Potentiometer Registor (http://eleparts.co.kr/EPX33HMN)
-* LDR(CDC)
-* IR Sensor
-* IR LED
-* Push Switch 
-* LED
-* Bread board
-* T-type GPIO Cobbler
-* Jumper cables M/F, M/M
-* capacior 330nF
+* LDR(CDC) (http://eleparts.co.kr/EPX36MHM)
+* IR Sensor/Receiver (https://www.eleparts.co.kr/EPX33JXV)
+* IR LED (http://www.eleparts.co.kr/EPX33JXY)
+* Push Tact Switch (http://www.eleparts.co.kr/EPX33HAH)
+* LED (http://www.eleparts.co.kr/EPX33DPJ )
+* Bread board (http://www.eleparts.co.kr/EPX6PXNN)
+* T-type GPIO Cobbler (http://www.eleparts.co.kr/EPXDFYL6)
+* Jumper cables M/M (http://www.eleparts.co.kr/EPXCHGC7)
+* Jumper cables M/F (http://www.eleparts.co.kr/EPXCTKH9)
+* capacitor 0.33uF (http://eleparts.co.kr/EPX3CMNL) 
 * Resistor 51ohm (http://eleparts.co.kr/EPX34LP4)
-* Resistor 220ohm
-* Resistor 1Kohm
-* Resistor 2Kohm
+* Resistor 220ohm (http://www.eleparts.co.kr/EPX34LPV)
+* Resistor 1Kohm (http://www.eleparts.co.kr/EPX34LRU)
+* Resistor 2Kohm (http://www.eleparts.co.kr/EPX34LT6)
 * Resistor 4.7Kohm
-* Resistor 10Kohm
-* Resistor 1Mohm
+* Resistor 10Kohm (http://www.eleparts.co.kr/EPX3333P)
+* Resistor 1Mohm (http://www.eleparts.co.kr/EPX34LVU)
 
 #### Others
 * USB Mini Fan (http://www.eleparts.co.kr/EPXDJJKP)
-* Wiless Keyboard
+* Wireless Keyboard
 * Mini Portable Speaker (http://www.eleparts.co.kr/EPXFCFP7)
